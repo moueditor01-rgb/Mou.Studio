@@ -268,7 +268,6 @@ html[dir=rtl] .clients span{text-transform:none;letter-spacing:0}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mbdefs"></defs></svg>
 <header>
   <a class="logo" href="#top">mou<span>.studio</span></a>
   <nav>
@@ -485,15 +484,7 @@ document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.c
 document.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest(TILT);if(c&&!c.contains(e.relatedTarget)){c.style.removeProperty('--rx');c.style.removeProperty('--ry');c.classList.remove('hot')}});
 // flip blur on folder cards
 const cats=document.getElementById('cats');
-const svgNS='http://www.w3.org/2000/svg',defs=document.getElementById('mbdefs');let fid=0;
-const pulse=e=>{const c=e.target.closest('.cat');if(!c||c.contains(e.relatedTarget))return;
-  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  if(!c._f){const f=document.createElementNS(svgNS,'filter'),g=document.createElementNS(svgNS,'feGaussianBlur');f.id='mb'+(fid++);f.setAttribute('x','-40%');f.setAttribute('y','-5%');f.setAttribute('width','180%');f.setAttribute('height','110%');g.setAttribute('stdDeviation','0 0');f.appendChild(g);defs.appendChild(f);c._f=f;c._g=g}
-  cancelAnimationFrame(c._r);const st=performance.now(),D=1100;
-  (function step(now){const k=Math.min(1,(now-st)/D);const v=26*Math.sin(Math.PI*Math.pow(k,.65));
-    c._g.setAttribute('stdDeviation',v.toFixed(2)+' 0');c.style.filter=k<1?`url(#${c._f.id})`:'none';if(k<1)c._r=requestAnimationFrame(step)})(st);
-};
-cats.addEventListener('mouseover',pulse);cats.addEventListener('mouseout',pulse);
+
 // calm red glow that follows the mouse
 const gf=document.getElementById('gf'),gg=document.getElementById('gglow');let tx=.3,ty=.8,cx=.3,cy=.8,inside=false;
 gf.addEventListener('pointermove',e=>{const r=gf.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height;inside=true});
