@@ -4,9 +4,9 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mostafa Mohsen — Motion Designer, Video Editor & Storyteller · mou.studio</title>
+<title>Mostafa Mohsen | Motion Designer, Video Editor & Storyteller · mou.studio</title>
 <meta name="description" content="One-man crew based in Riyadh: I shoot, direct, write, edit and animate full stories. Motion designer and video editor, open to opportunities.">
-<meta property="og:title" content="Mostafa Mohsen — Motion Designer, Video Editor & Content Creator">
+<meta property="og:title" content="Mostafa Mohsen | Motion Designer, Video Editor & Content Creator">
 <meta property="og:description" content="From idea to final cut. Storytelling, motion and AI-assisted production.">
 <meta property="og:image" content="assets/hero-mou.webp">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&family=Doto:wght@400;700&display=swap" rel="stylesheet">
@@ -200,6 +200,22 @@ html[dir=rtl] .hero h1,html[dir=rtl] .big{font-weight:700;letter-spacing:0}
 .badge,.badge svg,.badge text{direction:ltr;unicode-bidi:isolate;text-transform:none}
 .mix svg.wide{width:72px}
 @media(max-width:760px){.mix svg.wide{width:58px}}
+
+/* weights: light + bold */
+.hero h1{font-weight:300!important}
+.hero h1 i{font-weight:700!important}
+html[dir=rtl] .hero h1{font-weight:400!important}
+html[dir=rtl] .hero h1 i{font-weight:700!important}
+/* hero image contrast */
+.stage img{filter:brightness(1.18) contrast(1.12) saturate(1.05)}
+/* client logo wall */
+.clients{display:grid!important;grid-template-columns:repeat(4,1fr);gap:0!important;border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:clamp(15px,1.5vw,20px)!important;color:#e8e8e4!important}
+.clients span{display:grid;place-items:center;text-align:center;min-height:96px;padding:18px 14px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:linear-gradient(160deg,#ffffff08,transparent);transition:.3s}
+.clients span:hover{background:#ff2a2a14;color:#fff}
+.clients img{max-width:70%;max-height:44px;object-fit:contain;filter:grayscale(1) brightness(1.6)}
+html[dir=rtl] .clients span{text-transform:none;letter-spacing:0}
+@media(max-width:760px){.clients{grid-template-columns:1fr 1fr}.clients span{min-height:76px}}
+.job h3 span{display:block;margin-top:2px}
 </style>
 </head>
 <body>
@@ -219,7 +235,7 @@ html[dir=rtl] .hero h1,html[dir=rtl] .big{font-weight:700;letter-spacing:0}
   <p class="tag" data-i="tag"></p>
   <div class="btns"><a class="b1" href="#contact" data-i="cta"></a><a href="#work" data-i="cta2"></a></div>
   <div class="stage">
-    <img src="assets/hero-mou.webp" alt="Mostafa Mohsen — Video Editor, Motion Designer, Content Creator">
+    <img src="assets/hero-mou.webp" alt="Mostafa Mohsen, Video Editor, Motion Designer, Content Creator">
     <div class="fc a"><span class="mono" data-i="st1"></span><b data-i="st1v"></b></div>
     <div class="fc d"><span class="mono"><i class="dot"></i> <span data-i="hud1"></span></span><span class="tcv" id="tc">00:00:00:00</span></div>
   </div>
@@ -305,69 +321,69 @@ const T={
 en:{dir:'ltr',lang:'عربي',
  n:['Story','Work','Heritage','Experience','Contact'],
  hud1:'Portfolio 2026',eyebrow:'Mostafa Mohsen · Motion designer, video editor, content creator',h1:'Simple means.<i>Whole stories.</i>',
- tag:'I’m Mostafa — a one-man crew based in Riyadh. I take a story from the first idea to the final cut: I shoot it, write it, edit it and animate it.',
+ tag:'I’m Mostafa, a one-man crew in Riyadh. From the first idea to the final cut.',
  cta:'Get in touch',cta2:'See my work',
  st1:'Status',st1v:'Open to opportunities',st2:'Egyptian · Based in',st2v:'Riyadh, Saudi Arabia',roY:'Years of experience',roC:'Chapters',roK:'One-man crew',cl1:'Worked with',cl1v:'Al Rajhi · Almarai · PIF · Snapchat',
- storyT:'My story',storyBig:'I started in a newsroom. It taught me to love the story — and to tell it with whatever I have.',
- beats:[['Where it started','In 2013 I joined El-Watan News as a junior video journalist. That’s where I fell in love with the story itself — and with the challenge of telling it visually with the simplest means.'],['How I work','So I learned to do all of it: I come up with the idea, shoot it, direct it, edit it — and write the words when it needs them. I’m a one-man crew.'],['Where I am now','Today I mix filming, editing, narration and motion graphics in one piece, and I use AI to move faster where it helps.']],
+ storyT:'My story',storyBig:'I started in a newsroom. It taught me to love the story.',
+ beats:[['Where it started','2013, El-Watan News. I fell in love with telling stories visually.'],['How I work','Idea, shoot, direct, edit, write. One person.'],['Now','Filming, editing, narration and motion in one piece, with AI where it helps.']],
  mixT:'One person, the whole pipeline',
- mix:[['Idea & writing','Concept, research and the script when the story needs words.'],['Shoot & direct','Camera, framing and direction — on a small set or alone.'],['Edit & narrate','Rhythm, sound and voice that carry the viewer to the end.'],['Motion','Animation and graphics that explain and give the story its identity.']],
- mixNote:'Brands get one point of contact and a consistent vision from brief to delivery — without a big crew.',
+ mix:[['Idea & writing','Concept and script.'],['Shoot & direct','Camera and direction.'],['Edit & narrate','Rhythm, sound, voice.'],['Motion','Graphics that explain.']],
+ mixNote:'One contact. One vision. From brief to delivery.',
  workT:'Work',workBig:'Seven ways I tell stories.',
- cats:[['edit','Video Editing','Ads, news and brand films.'],['motion','Motion Graphics','Branding, UI motion and explainers.'],['logo','Logo Animation','Animated identities that bring a brand to life.'],['doc','Documentary','Long-form stories — people, places and history.'],['content','Content Creator','Full stories, shot, written and edited by me.'],['vlogs','Vlogs','Personal storytelling, places and travel.'],['ai','AI','Experiments and production with creative AI tools.']],
+ cats:[['edit','Video Editing','Ads, news, brand films.'],['motion','Motion Graphics','Branding and explainers.'],['logo','Logo Animation','Identities that move.'],['doc','Documentary','People, places, history.'],['content','Content Creator','Shot, written, edited by me.'],['vlogs','Vlogs','Places and travel.'],['ai','AI','Creative AI work.']],
  open:'Open folder',
- herT:'Stories of places',herBig:'Documenting historic places — and writing the story they never got to tell.',
- herP:'Since 2022 I’ve returned to what I love most: producing complete stories. I visit historic sites, film them and write their story, turning places into something people can watch and feel.',
- heritage:[['Amazigh of Egypt','Story · Film · Script'],['Historic Diriyah','Story · Film · Script'],['The Beginning of Alexandria and the End of the Pharaonic State','Story · Film · Script']],
+ herT:'Stories of places',herBig:'Historic places. The stories they never got to tell.',
+ herP:'Since 2022 I visit historic sites, film them and write their story.',
+ heritage:[['Amazigh of Egypt',''],['Historic Diriyah',''],['The Beginning of Alexandria and the End of the Pharaonic State','']],
  watch:'Watch on YouTube',
- aiT:'AI in my workflow',aiBig:'AI makes me faster. The story and the taste stay mine.',
- ai1:'I’m very interested in AI, and I use it in my work. It makes things that used to be hard — or take much longer — easier: ideation, visuals and production.',
- ai2:'I treat it as a tool, not a shortcut: the idea, the story and the final decisions are always human.',
+ aiT:'AI in my workflow',aiBig:'AI makes me faster. The story stays mine.',
+ ai1:'Ideas, visuals and production move faster with AI.',
+ ai2:'A tool, not a shortcut. The final decision is always mine.',
  chips:['Ideation','Visual concepts','Production speed','Creative AI tools'],aiBtn:'See AI work',
- clientsT:'Worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Tramontina'],
- expT:'Experience',expBig:'Seven chapters. Each one left something with me.',gave:'What it gave me',
+ clientsT:'Brands I’m proud to have worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Tramontina'],
+ expT:'Experience',expBig:'Seven chapters.',gave:'What it gave me',
  jobs:[
-  ['2013 — 2015','Junior Video Journalist','El-Watan News','My first job in video, inside a newsroom.','Where I learned that a story has to land fast: find what matters, say it clearly, move on. It’s also where my love for storytelling began.'],
-  ['Jan 2016 — May 2017','Video Editor','ElTahrir News','Short films and documentaries for the digital and editorial team.','Working next to journalists taught me to turn their material into a visual story, and gave me my first taste of documentary pacing.'],
-  ['May 2017 — Jul 2018','Film Maker','20 Uses','Advertising campaigns including Tramontina, Gawak Hekaya and Ta’heel.','Moving from news to advertising taught me that every second has a goal. I started shooting and directing, not only editing.'],
-  ['Jan 2018 — Jul 2018','Sr. Video Editor','Masrawy News','Edited documentaries and short films, and trained and mentored a team of editors.','Teaching other editors made me clearer about my own craft — I had to explain why, not only how.'],
-  ['Jul 2018 — May 2022','Sr. Motion Designer & Video Editor','Argaam Media · Riyadh','Turned complex financial information into clear, engaging visual stories for editorial and marketing content.','Four years of making complicated numbers simple. This is where motion became my main way to explain things.'],
-  ['May 2022 — May 2023','Sr. Motion Designer & Video Editor','The Bold Group · Riyadh','Motion graphics and edits for Almarai, ANB, Al Hilal Club, Snapchat, SFA, PIF, Cinema VOX and MiSK Foundation.','Big brands, tight deadlines, high standards. It taught me to deliver work that works for the client, fast, without losing the craft.'],
-  ['May 2023 — Present','Sr. Motion Designer','Azmx · Riyadh','Work with the UX/UI and digital transformation team on AZMX Branding, DGA and Anatomy. Outsourced animator for Al Rajhi Bank apps — micro-animations for Neotech, Al Rajhi Capital, Qaema, Urpay, Emkan, Tahweel Al Rajhi, Ejar and Nera.','Motion as part of the product, not decoration: small animations that guide real users. It brought precision and systems thinking into my work.']],
+  ['2013 to 2015','Junior Video Journalist','El-Watan News','My first video job, inside a newsroom.','Telling a story fast and clearly.'],
+  ['Jan 2016 to May 2017','Video Editor','ElTahrir News','Short films and documentaries.','Turning journalists’ material into visual stories.'],
+  ['May 2017 to Jul 2018','Film Maker','20 Uses','Ad campaigns: Tramontina, Gawak Hekaya, Ta’heel.','Every second has a goal. I started shooting and directing.'],
+  ['Jan 2018 to Jul 2018','Sr. Video Editor','Masrawy News','Documentaries, short films and mentoring editors.','Teaching others sharpened my own craft.'],
+  ['Jul 2018 to May 2022','Sr. Motion Designer & Video Editor','Argaam Media · Riyadh','Complex financial data into clear visual stories.','Motion became my way to explain.'],
+  ['May 2022 to May 2023','Sr. Motion Designer & Video Editor','The Bold Group · Riyadh','Motion and edits for Almarai, ANB, Al Hilal, Snapchat, PIF and more.','Big brands, tight deadlines, no shortcuts on craft.'],
+  ['May 2023 to Present','Sr. Motion Designer','Azmx · Riyadh','Product motion with the UX/UI team. Micro-animations for Al Rajhi Bank apps.','Motion as part of the product, not decoration.']],
  skillsT:'Tools & skills',skills:['After Effects','Premiere Pro','DaVinci Resolve','Audition','Photoshop','Illustrator','Filming & directing','Scriptwriting','Logo animation','Creative AI tools'],
- contT:'Contact',contS:'Have a project, or a role in mind? Let’s talk.',cEmail:'Email me',cWa:'WhatsApp',cCall:'Call',foot:'Recording since 2013'},
+ contT:'Contact',contS:'Have a project or a role in mind? Let’s talk.',cEmail:'Email me',cWa:'WhatsApp',cCall:'Call',foot:'Recording since 2013'},
 ar:{dir:'rtl',lang:'EN',
  n:['حكايتي','أعمالي','التراث','الخبرة','تواصل'],
  hud1:'بورتفوليو 2026',eyebrow:'مصطفى محسن · موشن ديزاينر ومونتير وصانع محتوى',h1:'إمكانيات بسيطة.<i>حكايات كاملة.</i>',
- tag:'أنا مصطفى — one-man crew مقيم في الرياض. باخد الحكاية من أول فكرة لحد النسخة الأخيرة من الفيديو: بصورها وبكتبها وبعمل لها مونتاج وموشن.',
+ tag:'أنا مصطفى، one-man crew في الرياض. من أول فكرة لحد النسخة الأخيرة من الفيديو.',
  cta:'تواصل معايا',cta2:'شاهد أعمالي',
  st1:'الحالة',st1v:'متاح لفرص جديدة',st2:'مصري · مقيم في',st2v:'الرياض، السعودية',roY:'سنة خبرة',roC:'مراحل',roK:'طاقم من فرد',cl1:'اشتغلت مع',cl1v:'الراجحي · المراعي · PIF · سناب شات',
- storyT:'حكايتي',storyBig:'بدأت من غرفة أخبار. علّمتني أحب القصة — وأحكيها بأي إمكانيات متاحة.',
- beats:[['فين بدأت','في 2013 بدأت في جريدة الوطن كـ Junior Video Journalist. هناك حبيت القصة نفسها، وحبيت التحدي إني أحكيها بالصورة بأبسط الإمكانيات.'],['بشتغل إزاي','فاتعلمت أعمل كل حاجة: بطلّع الفكرة، وأصورها، وأخرجها، وأعمل لها مونتاج — ولو محتاجة كلام بكتبه. أنا one-man crew.'],['أنا فين دلوقتي','النهارده بمزج التصوير والمونتاج والسرد والموشن في شغل واحد، وبستخدم الذكاء الاصطناعي عشان أسرّع حيث يفيد.']],
+ storyT:'حكايتي',storyBig:'بدأت من غرفة أخبار. هناك حبيت القصة.',
+ beats:[['فين بدأت','2013 في جريدة الوطن. هناك حبيت أحكي القصة بالصورة.'],['بشتغل إزاي','فكرة، تصوير، إخراج، مونتاج، كتابة. شخص واحد.'],['دلوقتي','تصوير ومونتاج وسرد وموشن في شغل واحد، وبالذكاء الاصطناعي حيث يفيد.']],
  mixT:'شخص واحد، خط الإنتاج كله',
- mix:[['الفكرة والكتابة','فكرة وبحث وسكريبت لما القصة تحتاج كلام.'],['التصوير والإخراج','كاميرا وتكوين وإخراج — في موقع صغير أو لوحدي.'],['المونتاج والسرد','إيقاع وصوت وتعليق يوصّلوا المشاهد للآخر.'],['الموشن','أنيميشن وجرافيكس بتشرح وبتدّي الحكاية هويتها.']],
- mixNote:'البراند بيتعامل مع شخص واحد ورؤية واحدة من البريف للتسليم — من غير طاقم كبير.',
+ mix:[['الفكرة والكتابة','فكرة وسكريبت.'],['التصوير والإخراج','كاميرا وإخراج.'],['المونتاج والسرد','إيقاع وصوت وتعليق.'],['الموشن','جرافيكس بتشرح.']],
+ mixNote:'شخص واحد، رؤية واحدة، من البريف للتسليم.',
  workT:'أعمالي',workBig:'سبع طرق بحكي بيها القصص.',
- cats:[['edit','مونتاج فيديو','إعلانات وأخبار وأفلام براند.'],['motion','موشن جرافيكس','براندينج وUI موشن وفيديوهات شرح.'],['logo','أنيميشن لوجو','هويات متحركة بتدّي البراند حياة.'],['doc','وثائقي','حكايات طويلة — ناس وأماكن وتاريخ.'],['content','صناعة المحتوى','حكايات كاملة، تصوير وكتابة ومونتاج بإيدي.'],['vlogs','فلوجز','حكي شخصي وأماكن وسفر.'],['ai','ذكاء اصطناعي','تجارب وإنتاج بأدوات الذكاء الاصطناعي الإبداعية.']],
+ cats:[['edit','مونتاج فيديو','إعلانات وأخبار وأفلام براند.'],['motion','موشن جرافيكس','براندينج وفيديوهات شرح.'],['logo','أنيميشن لوجو','هويات بتتحرك.'],['doc','وثائقي','ناس وأماكن وتاريخ.'],['content','صناعة المحتوى','تصوير وكتابة ومونتاج بإيدي.'],['vlogs','فلوجز','أماكن وسفر.'],['ai','ذكاء اصطناعي','شغل بأدوات الـ AI.']],
  open:'افتح الفولدر',
- herT:'حكايات الأماكن',herBig:'بوثّق أماكن تاريخية — وبكتب القصة اللي ماحدش حكاها.',
- herP:'من 2022 رجعت لأكتر حاجة بحبها: إنتاج قصص كاملة. بزور المواقع التاريخية، وبصورها، وبكتب حكايتها، وأحوّل المكان لحاجة الناس تشوفها وتحسّها.',
- heritage:[['أمازيغ مصر','قصة · تصوير · سيناريو'],['الدرعية التاريخية','قصة · تصوير · سيناريو'],['بداية الإسكندرية ونهاية الدولة الفرعونية','قصة · تصوير · سيناريو']],
+ herT:'حكايات الأماكن',herBig:'أماكن تاريخية. وقصص ماحدش حكاها.',
+ herP:'من 2022 بزور مواقع تاريخية، وبصورها، وبكتب حكايتها.',
+ heritage:[['أمازيغ مصر',''],['الدرعية التاريخية',''],['بداية الإسكندرية ونهاية الدولة الفرعونية','']],
  watch:'شاهد على يوتيوب',
- aiT:'الذكاء الاصطناعي في شغلي',aiBig:'الذكاء الاصطناعي بيسرّعني. القصة والذوق يفضلوا بتوعي.',
- ai1:'مهتم جدا بالذكاء الاصطناعي وبوظفه في شغلي. سهّل حاجات كتير كانت صعبة أو بتاخد وقت أطول: الأفكار والتصورات البصرية والإنتاج.',
- ai2:'بتعامل معاه كأداة مش اختصار: الفكرة والقصة والقرار النهائي دايما بشري.',
+ aiT:'الذكاء الاصطناعي في شغلي',aiBig:'الذكاء الاصطناعي بيسرّعني. القصة تفضل بتاعتي.',
+ ai1:'الأفكار والتصورات والإنتاج بتمشي أسرع بالـ AI.',
+ ai2:'أداة مش اختصار. القرار النهائي دايماً ليا.',
  chips:['توليد أفكار','تصورات بصرية','سرعة الإنتاج','أدوات AI إبداعية'],aiBtn:'شاهد أعمال الـ AI',
- clientsT:'اشتغلت مع',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Tramontina'],
- expT:'الخبرة',expBig:'سبع مراحل. كل واحدة سابت فيا حاجة.',gave:'إيه اللي أضافته ليا',
+ clientsT:'عملاء شرفت بالتعامل معاهم',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Tramontina'],
+ expT:'الخبرة',expBig:'سبع مراحل.',gave:'إيه اللي أضافته ليا',
  jobs:[
-  ['2013 — 2015','Junior Video Journalist','جريدة الوطن','أول شغل ليا في الفيديو، جوه غرفة أخبار.','هناك اتعلمت إن القصة لازم توصل بسرعة: تلاقي المهم، وتقوله بوضوح، وتكمّل. وده كمان المكان اللي بدأ فيه حبي للحكي.'],
-  ['يناير 2016 — مايو 2017','مونتير','التحرير نيوز','أفلام قصيرة ووثائقيات للفريق الرقمي والتحريري.','الشغل جنب الصحفيين علّمني أحوّل مادتهم لقصة مصورة، وادّاني أول إحساس بإيقاع الوثائقي.'],
-  ['مايو 2017 — يوليو 2018','صانع أفلام','20 Uses','حملات إعلانية منها Tramontina وجوّك حكاية وتأهيل.','الانتقال من الأخبار للإعلانات علّمني إن كل ثانية ليها هدف. وبدأت أصوّر وأخرج مش بس أعمل مونتاج.'],
-  ['يناير 2018 — يوليو 2018','مونتير أول','مصراوي','مونتاج وثائقيات وأفلام قصيرة، وتدريب وتوجيه فريق من المونتيرز.','تعليم المونتيرز التانيين خلّاني أفهم صنعتي أكتر — كنت لازم أشرح ليه، مش بس إزاي.'],
-  ['يوليو 2018 — مايو 2022','موشن ديزاينر ومونتير أول','أرقام ميديا · الرياض','حوّلت المعلومات المالية المعقدة لقصص بصرية واضحة وجذابة للمحتوى التحريري والتسويقي.','أربع سنين في تبسيط الأرقام المعقدة. هنا بقى الموشن طريقتي الأساسية في الشرح.'],
-  ['مايو 2022 — مايو 2023','موشن ديزاينر ومونتير أول','The Bold Group · الرياض','موشن جرافيك ومونتاج لـ المراعي وANB ونادي الهلال وسناب شات وSFA وPIF وسينما فوكس ومؤسسة مسك.','براندات كبيرة ومواعيد ضيقة ومعايير عالية. علّمتني أسلّم شغل يخدم العميل بسرعة من غير ما أفرّط في الصنعة.'],
-  ['مايو 2023 — الآن','موشن ديزاينر أول','Azmx · الرياض','شغال مع فريق UX/UI والتحول الرقمي على AZMX Branding وDGA وAnatomy. أنيميتور متعاقد لتطبيقات مصرف الراجحي — مايكرو أنيميشن لـ Neotech وAl Rajhi Capital وQaema وUrpay وEmkan وتحويل الراجحي وإيجار وNera.','الموشن كجزء من المنتج مش ديكور: أنيميشنز صغيرة بتوجّه مستخدمين حقيقيين. دخّلت الدقة والتفكير بالأنظمة في شغلي.']],
+  ['2013 إلى 2015','Junior Video Journalist','جريدة الوطن','أول شغل ليا في الفيديو، جوه غرفة أخبار.','أحكي القصة بسرعة ووضوح.'],
+  ['يناير 2016 إلى مايو 2017','مونتير','التحرير نيوز','أفلام قصيرة ووثائقيات.','أحوّل مادة الصحفيين لقصة مصورة.'],
+  ['مايو 2017 إلى يوليو 2018','صانع أفلام','20 Uses','حملات إعلانية: Tramontina وجوّك حكاية وتأهيل.','كل ثانية ليها هدف. وبدأت أصوّر وأخرج.'],
+  ['يناير 2018 إلى يوليو 2018','مونتير أول','مصراوي','وثائقيات وأفلام قصيرة وتوجيه مونتيرز.','تعليم غيري صقل صنعتي.'],
+  ['يوليو 2018 إلى مايو 2022','موشن ديزاينر ومونتير أول','أرقام ميديا · الرياض','معلومات مالية معقدة لقصص بصرية واضحة.','الموشن بقى طريقتي في الشرح.'],
+  ['مايو 2022 إلى مايو 2023','موشن ديزاينر ومونتير أول','The Bold Group · الرياض','موشن ومونتاج للمراعي وANB والهلال وسناب شات وPIF وغيرهم.','براندات كبيرة ومواعيد ضيقة، من غير تنازل عن الصنعة.'],
+  ['مايو 2023 إلى الآن','موشن ديزاينر أول','Azmx · الرياض','موشن للمنتج مع فريق UX/UI. مايكرو أنيميشن لتطبيقات مصرف الراجحي.','الموشن جزء من المنتج مش ديكور.']],
  skillsT:'الأدوات والمهارات',skills:['After Effects','Premiere Pro','DaVinci Resolve','Audition','Photoshop','Illustrator','تصوير وإخراج','كتابة سيناريو','أنيميشن لوجو','أدوات AI إبداعية'],
  contT:'تواصل',contS:'عندك مشروع أو فرصة شغل؟ خلّينا نتكلم.',cEmail:'ابعتلي إيميل',cWa:'واتساب',cCall:'اتصل',foot:'بصوّر من 2013'}};
 const S='fill="none" stroke="#ededea" stroke-width="1.2"';
@@ -392,7 +408,7 @@ function render(){
   $('chips').innerHTML=t.chips.map(c=>`<span>${c}</span>`).join('');
   const a=$('aiLink');a.href=F.ai;a.textContent=t.aiBtn;
   $('clients').innerHTML=t.clients.map(c=>`<span>${c}</span>`).join('');
-  $('jobs').innerHTML=t.jobs.map((j,i)=>`<div class="job"><div class="d"><b>0${i+1}</b>${j[0]}</div><div><h3>${j[1]} <span>— ${j[2]}</span></h3><p>${j[3]}</p><div class="gave"><span class="mono">${t.gave}</span><span class="t">${j[4]}</span></div></div></div>`).join('');
+  $('jobs').innerHTML=t.jobs.map((j,i)=>`<div class="job"><div class="d"><b>0${i+1}</b>${j[0]}</div><div><h3>${j[1]} <span>· ${j[2]}</span></h3><p>${j[3]}</p><div class="gave"><span class="mono">${t.gave}</span><span class="t">${j[4]}</span></div></div></div>`).join('');
   $('skillList').innerHTML=t.skills.map(s=>`<span>${s}</span>`).join('');
 }
 function toggle(){L=L==='en'?'ar':'en';localStorage.setItem('l',L);render()}
