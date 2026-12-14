@@ -266,12 +266,16 @@ html[dir=rtl] .clients span{text-transform:none;letter-spacing:0}
 .btns a.b1.hot::before{background:radial-gradient(90px circle at var(--mx,50%) var(--my,50%),#ffffff55,transparent 70%)}
 #lang{position:relative}
 
-/* white client logos */
-.clients{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important;border:0!important;border-radius:0!important;overflow:visible!important;--k:1}
-.clients span{flex:0 0 calc((100% - 40px)/5);box-sizing:border-box;height:92px;min-height:0!important;padding:0 8px!important;display:flex!important;align-items:center;justify-content:center;border:1px solid var(--line)!important;border-radius:14px;font-size:14px!important;line-height:1.35}
+/* white client logos: endless strip, moves left to right */
+.clients{display:block!important;direction:ltr;overflow:hidden!important;border:0!important;border-radius:0!important;--k:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.clients .track{display:flex;width:max-content;animation:logos 60s linear infinite;will-change:transform}
+.clients .set{display:flex}
+@keyframes logos{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.clients span{flex:0 0 172px;margin-right:10px;box-sizing:border-box;height:92px;min-height:0!important;padding:0 8px!important;display:flex!important;align-items:center;justify-content:center;text-align:center;border:1px solid var(--line)!important;border-radius:14px;font-size:14px!important;line-height:1.35}
 .clients span img{width:calc(var(--w)*var(--k)*1px)!important;height:calc(var(--h)*var(--k)*1px)!important;max-width:none!important;max-height:none!important;object-fit:contain;filter:none!important;opacity:.9}
 .clients span:hover img{opacity:1}
-@media(max-width:760px){.clients{gap:8px!important;--k:.76}.clients span{flex-basis:calc((100% - 16px)/3);height:72px;padding:0 4px!important;font-size:11px!important}}
+@media(max-width:760px){.clients{--k:.76}.clients .track{animation-duration:45s}.clients span{flex-basis:128px;margin-right:8px;height:72px;padding:0 4px!important;font-size:11px!important}}
+@media(prefers-reduced-motion:reduce){.clients{overflow-x:auto!important}.clients .track{animation:none}.clients .set[aria-hidden]{display:none}}
 /* work cards: even 4 / 2 / 1 grid */
 .cats{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:1fr;gap:16px!important}
 .cat{min-height:280px}
@@ -473,7 +477,8 @@ function render(){
   $('chips').innerHTML=t.chips.map(c=>`<span>${c}</span>`).join('');
   const a=$('aiLink');a.href=F.ai;a.textContent=t.aiBtn;
   const LOGOS=[["alrajhi",89,32],["almarai",66,42],["anb",82,34],["hilal",40,52],["snapchat",55,51],["sfa",94,41],["pif",93,41],["vox",91,31],["misk",87,45],["dga",114,34],["argaam",79,36],["sirc",80,35],["merak",108,26],null,null,["alibaba",86,33],["mada",92,31],["alwaleed",94,41],["retal",43,52]];
-  $('clients').innerHTML=t.clients.map((c,i)=>{const g=LOGOS[i];return g?`<span title="${c}"><img src="assets/clients/${g[0]}-w.png" alt="${c}" style="--w:${g[1]};--h:${g[2]}"></span>`:`<span>${c}</span>`}).join('');
+  const logoRow=t.clients.map((c,i)=>{const g=LOGOS[i];return g?`<span title="${c}"><img src="assets/clients/${g[0]}-w.png" alt="${c}" style="--w:${g[1]};--h:${g[2]}"></span>`:`<span>${c}</span>`}).join('');
+  $('clients').innerHTML=`<div class="track"><div class="set">${logoRow}</div><div class="set" aria-hidden="true">${logoRow}</div></div>`;
   $('jobs').innerHTML=t.jobs.map((j,i)=>`<div class="job"><div class="d"><b>0${i+1}</b>${j[0]}</div><div><h3>${j[1]} <span>· ${j[2]}</span></h3><p>${j[3]}</p><div class="gave"><span class="mono">${t.gave}</span><span class="t">${j[4]}</span></div></div></div>`).join('');
   $('skillList').innerHTML=t.skills.map(s=>`<span>${s}</span>`).join('');
 }
