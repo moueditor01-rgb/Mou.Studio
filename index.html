@@ -265,6 +265,20 @@ html[dir=rtl] .clients span{text-transform:none;letter-spacing:0}
 .btns a.hot::before,#lang.hot::before,.links a.hot::before{opacity:1}
 .btns a.b1.hot::before{background:radial-gradient(90px circle at var(--mx,50%) var(--my,50%),#ffffff55,transparent 70%)}
 #lang{position:relative}
+
+/* white client logos */
+.clients{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important;border:0!important;border-radius:0!important;overflow:visible!important;--k:1}
+.clients span{flex:0 0 calc((100% - 40px)/5);box-sizing:border-box;height:92px;min-height:0!important;padding:0 8px!important;display:flex!important;align-items:center;justify-content:center;border:1px solid var(--line)!important;border-radius:14px;font-size:14px!important;line-height:1.35}
+.clients span img{width:calc(var(--w)*var(--k)*1px)!important;height:calc(var(--h)*var(--k)*1px)!important;max-width:none!important;max-height:none!important;object-fit:contain;filter:none!important;opacity:.9}
+.clients span:hover img{opacity:1}
+@media(max-width:760px){.clients{gap:8px!important;--k:.76}.clients span{flex-basis:calc((100% - 16px)/3);height:72px;padding:0 4px!important;font-size:11px!important}}
+/* work cards: even 4 / 2 / 1 grid */
+.cats{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:1fr;gap:16px!important}
+.cat{min-height:280px}
+.cat .cf,.cat .cb{padding:24px 22px!important}
+.cat h3{font-size:clamp(21px,1.9vw,26px)!important;margin:12px 0 10px;min-height:2.2em;text-wrap:balance}
+@media(max-width:1000px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:620px){.cats{grid-template-columns:minmax(0,1fr)!important}.cat{min-height:200px}.cat h3{min-height:0}}
 </style>
 </head>
 <body>
@@ -365,7 +379,7 @@ html[dir=rtl] .clients span{text-transform:none;letter-spacing:0}
 
 <script>
 const D='https://drive.google.com/drive/folders/';
-const F={edit:D+'1uzYstlkql3dZ0jroKF4gq_v-ylIfzqMf',motion:D+'16GbisdZe4YDSobog5kPU25UuZB1QqJ6a',logo:D+'15sC2w6ibBpU7BAaev1wIvvKiOpLKeF9D',doc:D+'1ptmcHrSWo23uqO8KxkTjarUn-O6mP5Kp',content:D+'1y8QJhDS2WcJyymp9PLJzqGRgPYffSZf0',vlogs:D+'1zgHAow3ZDWyBu-hjUSv2CuHP_XGwTbsw',ai:D+'16PhOMGcYdlCTlyrUCv59RxnUmNpAe-Kd'};
+const F={edit:D+'1uzYstlkql3dZ0jroKF4gq_v-ylIfzqMf',motion:D+'16GbisdZe4YDSobog5kPU25UuZB1QqJ6a',logo:D+'15sC2w6ibBpU7BAaev1wIvvKiOpLKeF9D',doc:D+'1ptmcHrSWo23uqO8KxkTjarUn-O6mP5Kp',content:D+'1y8QJhDS2WcJyymp9PLJzqGRgPYffSZf0',vlogs:D+'1zgHAow3ZDWyBu-hjUSv2CuHP_XGwTbsw',ai:D+'16PhOMGcYdlCTlyrUCv59RxnUmNpAe-Kd',uiux:D+'1_5efoP3l7u7xtkIoqCqhRhBnzyFIAx7M'};
 const YT=['gFX1s4o9OLs','_XVLTKCOQ2w','jMNIWaJq2aM'];
 const T={
 en:{dir:'ltr',lang:'عربي',
@@ -379,8 +393,8 @@ en:{dir:'ltr',lang:'عربي',
  mixT:'One person, the whole pipeline',
  mix:[['Idea & writing','Concept and script.'],['Shoot & direct','Camera and direction.'],['Edit & narrate','Rhythm, sound, voice.'],['Motion','Graphics that explain.']],
  mixNote:'One contact. One vision. From brief to delivery.',
- workT:'Work',workBig:'Seven ways I tell stories.',
- cats:[['edit','Video Editing','Ads, news, brand films.'],['motion','Motion Graphics','Branding and explainers.'],['logo','Logo Animation','Identities that move.'],['doc','Documentary','People, places, history.'],['content','Content Creator','Shot, written, edited by me.'],['vlogs','Vlogs','Places and travel.'],['ai','AI','Creative AI work.']],
+ workT:'Work',workBig:'Eight ways I tell stories.',
+ cats:[['edit','Video Editing','Ads, news, brand films.'],['motion','Motion Graphics','Branding and explainers.'],['logo','Logo Animation','Identities that move.'],['uiux','UI/UX Animation','Interfaces in motion.'],['doc','Documentary','People, places, history.'],['content','Content Creator','Shot, written, edited by me.'],['vlogs','Vlogs','Places and travel.'],['ai','AI','Creative AI work.']],
  open:'Open folder',
  herT:'Stories of places',herBig:'Historic places. The stories they never got to tell.',
  herP:'Since 2022 I visit historic sites, film them and write their story.',
@@ -390,7 +404,7 @@ en:{dir:'ltr',lang:'عربي',
  ai1:'Ideas, visuals and production move faster with AI.',
  ai2:'A tool, not a shortcut. The final decision is always mine.',
  chips:['Ideation','Visual concepts','Production speed','Creative AI tools'],aiBtn:'See AI work',
- clientsT:'Brands I’m proud to have worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','ACN','Retal'],
+ clientsT:'Brands I’m proud to have worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','Alwaleed Philanthropies','Retal'],
  expT:'Experience',expBig:'Seven chapters.',gave:'What it gave me',
  jobs:[
   ['2013 to 2015','Junior Video Journalist','El-Watan News','My first video job, inside a newsroom.','Telling a story fast and clearly.'],
@@ -413,8 +427,8 @@ ar:{dir:'rtl',lang:'EN',
  mixT:'شخص واحد، خط الإنتاج كله',
  mix:[['الفكرة والكتابة','فكرة وسكريبت.'],['التصوير والإخراج','كاميرا وإخراج.'],['المونتاج والسرد','إيقاع وصوت وتعليق.'],['الموشن','جرافيكس بتشرح.']],
  mixNote:'شخص واحد، رؤية واحدة، من البريف للتسليم.',
- workT:'أعمالي',workBig:'سبع طرق بحكي بيها القصص.',
- cats:[['edit','مونتاج فيديو','إعلانات وأخبار وأفلام براند.'],['motion','موشن جرافيكس','براندينج وفيديوهات شرح.'],['logo','أنيميشن لوجو','هويات بتتحرك.'],['doc','وثائقي','ناس وأماكن وتاريخ.'],['content','صناعة المحتوى','تصوير وكتابة ومونتاج بإيدي.'],['vlogs','فلوجز','أماكن وسفر.'],['ai','ذكاء اصطناعي','شغل بأدوات الـ AI.']],
+ workT:'أعمالي',workBig:'تمن طرق بحكي بيها القصص.',
+ cats:[['edit','مونتاج فيديو','إعلانات وأخبار وأفلام براند.'],['motion','موشن جرافيكس','براندينج وفيديوهات شرح.'],['logo','أنيميشن لوجو','هويات بتتحرك.'],['uiux','أنيميشن UI/UX','واجهات بتتحرك.'],['doc','وثائقي','ناس وأماكن وتاريخ.'],['content','صناعة المحتوى','تصوير وكتابة ومونتاج بإيدي.'],['vlogs','فلوجز','أماكن وسفر.'],['ai','ذكاء اصطناعي','شغل بأدوات الـ AI.']],
  open:'افتح الفولدر',
  herT:'حكايات الأماكن',herBig:'أماكن تاريخية. وقصص ماحدش حكاها.',
  herP:'من 2022 بزور مواقع تاريخية، وبصورها، وبكتب حكايتها.',
@@ -424,7 +438,7 @@ ar:{dir:'rtl',lang:'EN',
  ai1:'الأفكار والتصورات والإنتاج بتمشي أسرع بالـ AI.',
  ai2:'أداة مش اختصار. القرار النهائي دايماً ليا.',
  chips:['توليد أفكار','تصورات بصرية','سرعة الإنتاج','أدوات AI إبداعية'],aiBtn:'شاهد أعمال الـ AI',
- clientsT:'عملاء شرفت بالتعامل معاهم',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','ACN','Retal'],
+ clientsT:'عملاء شرفت بالتعامل معاهم',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','مؤسسة الوليد للإنسانية','Retal'],
  expT:'الخبرة',expBig:'سبع مراحل.',gave:'إيه اللي أضافته ليا',
  jobs:[
   ['2013 إلى 2015','Junior Video Journalist','جريدة الوطن','أول شغل ليا في الفيديو، جوه غرفة أخبار.','أحكي القصة بسرعة ووضوح.'],
@@ -458,7 +472,8 @@ function render(){
   $('hgrid').innerHTML=t.heritage.map((h,i)=>`<a class="hcard" href="https://www.youtube.com/watch?v=${YT[i]}" target="_blank" rel="noopener"><div class="thumb" style="background-image:url(https://i.ytimg.com/vi/${YT[i]}/hqdefault.jpg)"><i>▶</i></div><b>${h[0]}</b></a>`).join('');
   $('chips').innerHTML=t.chips.map(c=>`<span>${c}</span>`).join('');
   const a=$('aiLink');a.href=F.ai;a.textContent=t.aiBtn;
-  $('clients').innerHTML=t.clients.map(c=>`<span>${c}</span>`).join('');
+  const LOGOS=[["alrajhi",89,32],["almarai",66,42],["anb",82,34],["hilal",40,52],["snapchat",55,51],["sfa",94,41],["pif",93,41],["vox",91,31],["misk",87,45],["dga",114,34],["argaam",79,36],["sirc",80,35],["merak",108,26],null,null,["alibaba",86,33],["mada",92,31],["alwaleed",94,41],["retal",43,52]];
+  $('clients').innerHTML=t.clients.map((c,i)=>{const g=LOGOS[i];return g?`<span title="${c}"><img src="assets/clients/${g[0]}-w.png" alt="${c}" style="--w:${g[1]};--h:${g[2]}"></span>`:`<span>${c}</span>`}).join('');
   $('jobs').innerHTML=t.jobs.map((j,i)=>`<div class="job"><div class="d"><b>0${i+1}</b>${j[0]}</div><div><h3>${j[1]} <span>· ${j[2]}</span></h3><p>${j[3]}</p><div class="gave"><span class="mono">${t.gave}</span><span class="t">${j[4]}</span></div></div></div>`).join('');
   $('skillList').innerHTML=t.skills.map(s=>`<span>${s}</span>`).join('');
 }
