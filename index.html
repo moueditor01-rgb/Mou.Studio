@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
-<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mostafa Mohsen | Motion Designer, Video Editor & Storyteller · mou.studio</title>
@@ -408,7 +407,7 @@ en:{dir:'ltr',lang:'عربي',
  ai1:'Ideas, visuals and production move faster with AI.',
  ai2:'A tool, not a shortcut. The final decision is always mine.',
  chips:['Ideation','Visual concepts','Production speed','Creative AI tools'],aiBtn:'See AI work',
- clientsT:'Brands I’m proud to have worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','Alwaleed Philanthropies','Retal'],
+ clientsT:'Brands I’m proud to have worked with',clients:['Al Rajhi Bank','Almarai','ANB','Al Hilal Club','Snapchat','SFA','PIF','Cinema VOX','MiSK Foundation','DGA','Argaam','Sirc','AZMX','Saudi Tharwa','The Zone','The Bold Group','Alibaba','Mada','Alwaleed Philanthropies','Retal'],
  expT:'Experience',expBig:'Seven chapters.',gave:'What it gave me',
  jobs:[
   ['2013 to 2015','Junior Video Journalist','El-Watan News','My first video job, inside a newsroom.','Telling a story fast and clearly.'],
@@ -442,7 +441,7 @@ ar:{dir:'rtl',lang:'EN',
  ai1:'الأفكار والتصورات والإنتاج بتمشي أسرع بالـ AI.',
  ai2:'أداة مش اختصار. القرار النهائي دايماً ليا.',
  chips:['توليد أفكار','تصورات بصرية','سرعة الإنتاج','أدوات AI إبداعية'],aiBtn:'شاهد أعمال الـ AI',
- clientsT:'عملاء شرفت بالتعامل معاهم',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Sirc','Merak','The Zone','The Bold Group','Alibaba','Mada','مؤسسة الوليد للإنسانية','Retal'],
+ clientsT:'عملاء شرفت بالتعامل معاهم',clients:['مصرف الراجحي','المراعي','البنك العربي الوطني','نادي الهلال','سناب شات','SFA','صندوق الاستثمارات العامة','سينما فوكس','مؤسسة مسك','DGA','أرقام','Sirc','عزم إكس','ثروة السعودية','ذا زون','The Bold Group','Alibaba','Mada','مؤسسة الوليد للإنسانية','Retal'],
  expT:'الخبرة',expBig:'سبع مراحل.',gave:'إيه اللي أضافته ليا',
  jobs:[
   ['2013 إلى 2015','Junior Video Journalist','جريدة الوطن','أول شغل ليا في الفيديو، جوه غرفة أخبار.','أحكي القصة بسرعة ووضوح.'],
@@ -476,7 +475,7 @@ function render(){
   $('hgrid').innerHTML=t.heritage.map((h,i)=>`<a class="hcard" href="https://www.youtube.com/watch?v=${YT[i]}" target="_blank" rel="noopener"><div class="thumb" style="background-image:url(https://i.ytimg.com/vi/${YT[i]}/hqdefault.jpg)"><i>▶</i></div><b>${h[0]}</b></a>`).join('');
   $('chips').innerHTML=t.chips.map(c=>`<span>${c}</span>`).join('');
   const a=$('aiLink');a.href=F.ai;a.textContent=t.aiBtn;
-  const LOGOS=[["alrajhi",89,32],["almarai",66,42],["anb",82,34],["hilal",40,52],["snapchat",55,51],["sfa",94,41],["pif",93,41],["vox",91,31],["misk",87,45],["dga",114,34],["argaam",79,36],["sirc",80,35],["merak",108,26],null,null,["alibaba",86,33],["mada",92,31],["alwaleed",94,41],["retal",43,52]];
+  const LOGOS=[["alrajhi",89,32],["almarai",66,42],["anb",82,34],["hilal",40,52],["snapchat",55,51],["sfa",94,41],["pif",93,41],["vox",91,31],["misk",87,45],["dga",114,34],["argaam",79,36],["sirc",80,35],["azmx",97,29],["tharwa",101,28],["zone",71,39],null,["alibaba",86,33],["mada",92,31],["alwaleed",94,41],["retal",43,52]];
   const logoRow=t.clients.map((c,i)=>{const g=LOGOS[i];return g?`<span title="${c}"><img src="assets/clients/${g[0]}-w.png" alt="${c}" style="--w:${g[1]};--h:${g[2]}"></span>`:`<span>${c}</span>`}).join('');
   $('clients').innerHTML=`<div class="track"><div class="set">${logoRow}</div><div class="set" aria-hidden="true">${logoRow}</div></div>`;
   $('jobs').innerHTML=t.jobs.map((j,i)=>`<div class="job"><div class="d"><b>0${i+1}</b>${j[0]}</div><div><h3>${j[1]} <span>· ${j[2]}</span></h3><p>${j[3]}</p><div class="gave"><span class="mono">${t.gave}</span><span class="t">${j[4]}</span></div></div></div>`).join('');
